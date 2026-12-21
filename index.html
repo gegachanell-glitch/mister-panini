@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mister Panini</title>
+<link rel="icon" href="img/logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@400;700;900&family=Rubik:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="#top"><img src="img/logo.png" alt="">Mister Panini</a>
+  <nav><a href="#menu" data-i="menu"></a><a href="#find" data-i="find"></a></nav>
+  <div class="langs"><button data-lang="ka">ქარ</button><button data-lang="en">EN</button><button data-lang="ru">RU</button></div>
+</header>
+<main id="top">
+  <section class="hero">
+    <div>
+      <h1 data-i="title"></h1>
+      <p data-i="lead"></p>
+      <a class="btn" href="#menu" data-i="see"></a>
+      <a class="btn ghost" href="#find" data-i="route"></a>
+    </div>
+    <img src="img/logo.png" alt="Mister Panini">
+  </section>
+  <div class="grill"></div>
+  <section id="menu">
+    <h2 data-i="menu"></h2>
+    <div class="sizes"><button data-size="0" data-i="mini"></button><button data-size="1" data-i="std"></button><button data-size="2" data-i="large"></button></div>
+    <div id="cards"></div>
+  </section>
+  <section id="find">
+    <h2 data-i="find"></h2>
+    <p data-i="where"></p>
+    <iframe title="Mister Panini map" loading="lazy" src="https://maps.google.com/maps?q=41.649392,41.635676&z=17&output=embed"></iframe>
+    <a class="btn" target="_blank" rel="noopener" href="https://maps.app.goo.gl/BmH9MPBtSegU1bXRA" data-i="open"></a>
+  </section>
+</main>
+<footer>Mister Panini, მისტერ პანინი</footer>
+<script src="script.js"></script>
+</body>
+</html>
